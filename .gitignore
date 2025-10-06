@@ -1,0 +1,23 @@
+# Dependencies and environment
+node_modules/
+.env
+
+# Logs and temporary files
+logs/
+*.log
+*.bak
+*.lock
+
+# Python files (if not needed)
+*.py
+*.txt
+
+# Optional configs
+signal_tracker.json
+trade_cooldowns.json
+
+server.js
+
+
+# Do NOT ignore .js or trades.json
+# Keep package files so repo can be reproducible
